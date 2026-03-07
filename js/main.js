@@ -200,15 +200,17 @@ if (canvas) {
 
     function init() {
         const dpr = window.devicePixelRatio || 1;
-        const displayWidth = canvas.offsetWidth || window.innerWidth;
-        const displayHeight = canvas.offsetHeight || window.innerHeight;
+        // Use parent container for accurate combined height
+        const parent = canvas.parentElement.parentElement; // Get .main-bg-wrapper
+        const displayWidth = parent.offsetWidth || window.innerWidth;
+        const displayHeight = parent.offsetHeight || window.innerHeight;
         
         canvas.width = displayWidth * dpr;
         canvas.height = displayHeight * dpr;
         ctx.scale(dpr, dpr);
         
         nodes = [];
-        nodeColor = body.classList.contains('dark-mode') ? 'rgba(124, 82, 199, 0.9)' : 'rgba(94, 53, 177, 0.8)';
+        nodeColor = body.classList.contains('dark-mode') ? 'rgba(124, 82, 199, 0.7)' : 'rgba(94, 53, 177, 0.6)';
         
         for (let x = 0; x < displayWidth + spacing; x += spacing) {
             for (let y = 0; y < displayHeight + spacing; y += spacing) {
