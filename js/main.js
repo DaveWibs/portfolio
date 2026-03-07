@@ -1,5 +1,8 @@
 // DOM elements
 const body = document.querySelector('body');
+if (!body) {
+    console.error('Body element not found');
+}
 const header = document.querySelector('header');
 const themeToggle = document.querySelector('.theme-toggle');
 const menuToggle = document.querySelector('.menu-toggle');
@@ -12,6 +15,7 @@ const backToTop = document.querySelector('.back-to-top');
 
 // Check for saved theme preference
 document.addEventListener('DOMContentLoaded', () => {
+    if (!body) return;
     const savedTheme = localStorage.getItem('theme');
     if (savedTheme === 'dark') {
         body.classList.add('dark-mode');
