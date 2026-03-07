@@ -284,88 +284,18 @@ nav {
     transition: all var(--transition-normal);
 }
 
-/* ===== Hero Section ===== */
-.hero {
+/* ===== Hero & About Canvas Background ===== */
+.hero, .about {
     position: relative;
-    min-height: 100vh;
-    display: flex;
-    align-items: center;
-    padding-top: 8rem;
+    background-color: transparent !important; /* Show canvas behind */
+    z-index: 2;
+}
+
+/* Background Color Wrapper for the combined sections */
+.main-bg-wrapper {
+    position: relative;
     background-color: var(--background-alt);
     overflow: hidden;
-}
-
-/* Background Blobs */
-.hero::before,
-.hero::after {
-    content: '';
-    position: absolute;
-    width: 600px;
-    height: 600px;
-    border-radius: 50%;
-    filter: blur(100px);
-    z-index: 0;
-    opacity: 0.25; /* Increased from 0.15 */
-    animation: blob-float 20s infinite alternate;
-}
-
-.hero::before {
-    background: radial-gradient(circle, var(--primary-color), transparent 70%);
-    top: -150px;
-    right: -100px;
-}
-
-.hero::after {
-    background: radial-gradient(circle, var(--secondary-color), transparent 70%);
-    bottom: -150px;
-    left: -100px;
-    animation-delay: -10s;
-}
-
-@keyframes blob-float {
-    0% { transform: translate(0, 0) scale(1) rotate(0deg); }
-    100% { transform: translate(100px, 100px) scale(1.2) rotate(90deg); }
-}
-
-.hero-content {
-    width: 60%;
-    z-index: 2;
-    position: relative;
-    /* Removed transform transition to focus on the canvas interaction */
-}
-
-.hero h1 {
-    font-size: 7.2rem;
-    margin-bottom: var(--spacing-xs);
-    position: relative;
-    letter-spacing: -2px;
-    background: linear-gradient(135deg, var(--text-color) 30%, var(--primary-color));
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-}
-
-.hero h2 {
-    font-size: 2.8rem;
-    color: var(--primary-color);
-    margin-bottom: var(--spacing-sm);
-    font-weight: 500;
-    letter-spacing: 2px;
-    text-transform: uppercase;
-    opacity: 0.9;
-}
-
-.hero p {
-    font-size: 2.1rem;
-    margin-bottom: var(--spacing-md);
-    max-width: 600px;
-    color: var(--text-color-light);
-    font-weight: 400;
-    line-height: 1.4;
-}
-
-.hero-cta {
-    display: flex;
-    gap: var(--spacing-sm);
 }
 
 .hero-image {
@@ -382,7 +312,15 @@ nav {
     width: 100%;
     height: 100%;
     display: block;
-    opacity: 1; /* Full opacity for visibility */
+    opacity: 0.8;
+}
+
+/* ===== Hero Section ===== */
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding-top: 8rem;
 }
 
 @keyframes rotate-shape {
