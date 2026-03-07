@@ -1,8 +1,5 @@
 // DOM elements
 const body = document.querySelector('body');
-if (!body) {
-    console.error('Body element not found');
-}
 const header = document.querySelector('header');
 const themeToggle = document.querySelector('.theme-toggle');
 const menuToggle = document.querySelector('.menu-toggle');
@@ -15,7 +12,6 @@ const backToTop = document.querySelector('.back-to-top');
 
 // Check for saved theme preference
 document.addEventListener('DOMContentLoaded', () => {
-    if (!body) return;
     const savedTheme = localStorage.getItem('theme');
     if (savedTheme === 'dark') {
         body.classList.add('dark-mode');
@@ -321,39 +317,16 @@ function activateCat() {
     }
 }
 
-// Scroll Reveal Animation
-const revealElements = () => {
-    const reveals = document.querySelectorAll('.reveal');
-    
-    const observer = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                entry.target.classList.add('active');
-            }
-        });
-    }, {
-        threshold: 0.1,
-        rootMargin: "0px 0px -50px 0px"
-    });
-    
-    reveals.forEach(reveal => {
-        observer.observe(reveal);
+// Add animation to elements
+const animateOnScroll = () => {
+    const elements = document.querySelectorAll('.animate-on-scroll');
+    elements.forEach(element => {
+        const elementPosition = element.getBoundingClientRect().top;
+        const screenPosition = window.innerHeight / 1.3;
+        if (elementPosition < screenPosition) {
+            element.classList.add('animated');
+        }
     });
 };
-
-window.addEventListener('load', revealElements);
-
-// Trigger animations on page load
-window.addEventListener('load', () => {
-    const animateOnScroll = () => {
-        const elements = document.querySelectorAll('.animate-on-scroll');
-        elements.forEach(element => {
-            const elementPosition = element.getBoundingClientRect().top;
-            const screenPosition = window.innerHeight / 1.3;
-            if (elementPosition < screenPosition) {
-                element.classList.add('animated');
-            }
-        });
-    };
-    animateOnScroll();
-});
+window.addEventListener('scroll', animateOnScroll);
+window.addEventListener('load', animateOnScroll);
