@@ -92,10 +92,10 @@
     <header>
         <div class="container">
             <nav>
-                <div class="logo">DB</div>
+                <div class="logo"><a href="../../index.html">DB</a></div>
                 <ul class="nav-links">
                     <li><a href="../../index.html#about" class="nav-link">About</a></li>
-                    <li><a href="../../index.html#services" class="nav-link">Services</a></li>
+                    <li><a href="../../index.html#expertise" class="nav-link">Expertise</a></li>
                     <li><a href="../../index.html#projects" class="nav-link">Projects</a></li>
                     <li><a href="../../index.html#contact" class="nav-link">Contact</a></li>
                 </ul>
@@ -124,7 +124,7 @@
                 <div class="project-content">
                     <div class="project-main">
                         <div class="project-image">
-                            <span>Project Screenshot</span>
+                            <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?q=80&w=1200&auto=format&fit=crop" alt="Apollo AI Support Co-pilot" style="width: 100%; height: 100%; object-fit: cover; border-radius: 8px;">
                         </div>
                         <h2>Project Overview</h2>
                         <p>Apollo is a portable, intelligent technical support system leveraging natural language processing to automatically handle technical inquiries. This AI-powered co-pilot assists support teams by providing instant, accurate responses to common technical questions.</p>
@@ -177,34 +177,13 @@
         </div>
     </footer>
 
-    <script>
-        // Independent theme toggle functionality for project pages
-        // Check if dark mode is set in localStorage and apply it on page load
-        if(localStorage.getItem('theme') === 'dark') {
-            document.body.classList.add('dark-mode');
-        }
-        
-        // Theme toggle functionality
-        document.querySelector('.theme-toggle').addEventListener('click', function() {
-            document.body.classList.toggle('dark-mode');
-            // Store the preference in localStorage
-            localStorage.setItem('theme', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
-        });
-        
-        // Mobile menu toggle
-        document.querySelector('.menu-toggle').addEventListener('click', function() {
-            this.classList.toggle('active');
-            document.querySelector('.nav-links').classList.toggle('active');
-        });
-        
-        // Back to top functionality
-        document.querySelector('.back-to-top').addEventListener('click', (e) => {
-            e.preventDefault();
-            window.scrollTo({
-                top: 0,
-                behavior: 'smooth'
-            });
-        });
-    </script>
+    <div id="cat-easter-egg" class="cat-container">
+        <div class="cat-content">
+            <span class="manga-text">Heh heh heh...</span>
+            <img src="../../images/cat.png" alt="Easter Egg Cat" class="cat-img">
+        </div>
+    </div>
+
+    <script src="../../js/main.js"></script>
 </body>
 </html>
