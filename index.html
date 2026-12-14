@@ -1,325 +1,104 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en-AU" id="top">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dave Botton | Software Engineer</title>
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Raleway:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dave Botton — Software Engineer in Sydney</title>
+  <meta name="description" content="I build accessible software, desktop apps and developer tools. Explore my work on LEAP Web, Bridge Captions and ArchiveFinder.">
+  <link rel="icon" href="images/mark.svg">
+  <link rel="preload" href="fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js"></script>
 </head>
-<body class="light-mode">
-    <header>
-        <div class="container">
-            <nav>
-                <div class="logo"><a href="#">DB</a></div>
-                <ul class="nav-links">
-                    <li><a href="#about" class="nav-link">About</a></li>
-                    <li><a href="#expertise" class="nav-link">Expertise</a></li>
-                    <li><a href="#projects" class="nav-link">Projects</a></li>
-                    <li><a href="#contact" class="nav-link">Contact</a></li>
-                </ul>
-                <div class="theme-toggle">
-                    <i class="fas fa-sun light-icon"></i>
-                    <i class="fas fa-moon dark-icon"></i>
-                    <div class="toggle-ball"></div>
-                </div>
-                <div class="menu-toggle">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </div>
-            </nav>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="wrap">
+    <a class="brand" href="#top" aria-label="DaveWibs home"><img src="images/mark.svg" alt="" width="40" height="36">DaveWibs</a>
+    <nav aria-label="Main">
+      <a href="#projects">Work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <button class="theme" type="button" aria-label="Dark mode" aria-pressed="false" hidden><svg aria-hidden="true" class="icon moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 13A9 9 0 0 1 11 3.2 9 9 0 1 0 20.8 13Z"/></svg><svg aria-hidden="true" class="icon sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></button>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="intro" aria-labelledby="name">
+      <div class="wrap">
+        <div class="eyebrow"><svg aria-hidden="true" class="icon pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M8 1h8v2h3v3h2v8h-2v2h-2v2h-2v2h-2v3h-2v-3H9v-2H7v-2H5v-2H3V6h2V3h3zm2 5v2H8v4h2v2h4v-2h2V8h-2V6z"/></svg> Sydney, Australia</div>
+        <h1 id="name">Dave Botton<span aria-hidden="true">.</span></h1>
+        <p>Software engineer focused on accessibility, developer tools and desktop apps.</p>
+        <div class="actions">
+          <a class="button" href="#projects">View my work <svg aria-hidden="true" class="icon down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a>
+          <a href="https://github.com/DaveWibs" aria-label="GitHub"><svg aria-hidden="true" class="icon github" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.11.8-.25.8-.56v-2.16c-3.24.71-3.92-1.38-3.92-1.38-.53-1.35-1.3-1.71-1.3-1.71-1.05-.73.09-.71.09-.71 1.16.08 1.78 1.2 1.78 1.2 1.04 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.58-.29-5.29-1.29-5.29-5.74 0-1.27.45-2.3 1.2-3.12-.12-.3-.52-1.48.12-3.08 0 0 .98-.32 3.2 1.18a11.13 11.13 0 0 1 5.83 0c2.22-1.5 3.2-1.18 3.2-1.18.64 1.6.24 2.78.12 3.08.75.82 1.2 1.85 1.2 3.12 0 4.46-2.72 5.44-5.3 5.73.41.36.78 1.07.78 2.16v3.2c0 .31.21.68.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg></a>
+          <a href="https://www.linkedin.com/in/david-botton-00a72ab3/" aria-label="LinkedIn"><svg aria-hidden="true" class="icon linkedin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M3 1.5h18q1.5 0 1.5 1.5v18q0 1.5-1.5 1.5H3q-1.5 0-1.5-1.5V3q0-1.5 1.5-1.5zm1.7 8v10H8v-10zm1.65-5.1a1.9 1.9 0 1 0 0 3.8 1.9 1.9 0 1 0 0-3.8zm3.8 5.1v10h3.2v-5c0-1.4.3-2.5 1.9-2.5s1.65 1.4 1.65 2.6v4.9H20v-5.6c0-2.8-.65-4.6-3.75-4.6-1.5 0-2.5.8-3 1.6V9.5z"/></svg></a>
         </div>
-    </header>
+      </div>
+    </section>
 
-    <main>
-        <div class="main-bg-wrapper">
-            <div class="hero-image">
-                <canvas id="hero-canvas"></canvas>
-            </div>
-            <!-- Hero Section -->
-            <section class="hero">
-                <div class="container">
-                    <div class="hero-content">
-                        <h1 class="glitch" data-text="Dave Botton">Dave Botton</h1>
-                        <h2>Software Engineer</h2>
-                        <p>Building high-performance applications with Rust, Python, and TypeScript.</p>
-                        <div class="hero-cta">
-                            <a href="#projects" class="btn primary-btn">View My Work</a>
-                            <a href="#contact" class="btn secondary-btn">Contact Me</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="scroll-indicator">
-                    <a href="#about">
-                        <span></span>
-                        <span></span>
-                        <span></span>
-                    </a>
-                </div>
-            </section>
-
-            <!-- About Section -->
-            <section id="about" class="about">
-                <div class="container">
-                    <div class="section-header">
-                        <h2>About Me</h2>
-                        <div class="separator"></div>
-                    </div>
-                    <div class="about-content">
-                        <div class="about-image">
-                            <div class="img-container">
-                                <!-- Profile image -->
-                                <img src="images/1594969456203.jpg" alt="Dave Botton" class="profile-image">
-                            </div>
-                            <div class="tech-stack">
-                                <span class="tech-badge">Rust</span>
-                                <span class="tech-badge">Python</span>
-                                <span class="tech-badge">TypeScript</span>
-                                <span class="tech-badge">Node.js</span>
-                                <span class="tech-badge">AWS</span>
-                                <span class="tech-badge">OpenAI</span>
-                            </div>
-                        </div>
-                        <div class="about-text">
-                            <p>As a Software Engineer, I specialize in building robust and scalable applications using Rust, Python, and TypeScript.</p>
-                            <p>With expertise in backend systems, performance optimization, and AI-enhanced applications, I deliver high-quality code that solves complex problems.</p>
-                            <p>My approach combines deep technical knowledge with a focus on modern engineering practices to build systems that are both efficient and maintainable.</p>
-                            <div class="stats">
-                                <div class="stat-item">
-                                    <h3>5+</h3>
-                                    <p>Years of Experience</p>
-                                </div>
-                                <div class="stat-item">
-                                    <h3>10+</h3>
-                                    <p>Projects Completed</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
+    <section class="wrap work" id="projects" aria-labelledby="work-heading">
+      <div class="section-top">
+        <h2 id="work-heading"><svg aria-hidden="true" class="icon prompt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" fill="currentColor" d="M1 3h4v3h3v3h3v6H8v3H5v3H1v-4h3v-3h3v-4H4V7H1zm11 14h11v4H12z"/></svg> Selected work</h2>
+        <div class="views" role="group" aria-label="Project layout" hidden>
+          <button value="grid" aria-label="Grid view" aria-pressed="true"><svg aria-hidden="true" class="icon grid" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M2 2h8v8H2zm12 0h8v8h-8zM2 14h8v8H2zm12 0h8v8h-8z"/></svg></button>
+          <button value="list" aria-label="List view" aria-pressed="false"><svg aria-hidden="true" class="icon list" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5h13M8 12h13M8 19h13M3 5h.5M3 12h.5M3 19h.5"/></svg></button>
         </div>
+      </div>
+      <div class="projects">
+        <article>
+          <img class="cover" src="images/leap.png" width="180" height="103" alt="">
+          <div>
+            <h3><a href="projects/leap/index.html">LEAP Accessibility <svg aria-hidden="true" class="icon next" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></h3>
+            <div class="meta">LEAP Legal Software</div>
+            <p>I built the full accessibility suite for LEAP Web and an SDK for third-party developers.</p>
+          </div>
+        </article>
+        <article>
+          <img class="cover" src="images/captions.png" width="180" height="103" alt="">
+          <div>
+            <h3><a href="https://github.com/DaveWibs/bridge-captions">Bridge Captions <svg aria-hidden="true" class="icon out" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+            <div class="meta">Node.js · Python · Whisper</div>
+            <p>A prototype that captions Discord calls on a second screen so you can see who’s speaking while you play.</p>
+          </div>
+        </article>
+        <article>
+          <img class="cover" src="images/archive.png" width="180" height="103" alt="">
+          <div>
+            <h3><a href="https://github.com/DaveWibs/ArchiveFinder">ArchiveFinder <svg aria-hidden="true" class="icon out" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></h3>
+            <div class="meta">Rust · Tauri · React</div>
+            <p>A desktop app for searching the Internet Archive, filtering by date and media type, and downloading individual files.</p>
+          </div>
+        </article>
+      </div>
+      <details class="more">
+        <summary>More projects</summary>
+        <a href="projects/aws-reporter/index.html">AWS Reporter<span class="meta">Node.js · AWS</span><svg aria-hidden="true" class="icon next" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
+        <a href="projects/apollo/index.html">Apollo<span class="meta">Python · OpenAI · Gradio</span><svg aria-hidden="true" class="icon next" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
+        <a href="projects/documentation/index.html">Documentation Generator<span class="meta">Python · Ollama</span><svg aria-hidden="true" class="icon next" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
+        <a href="projects/cover-letter/index.html">Cover Letter Generator<span class="meta">Python · Node.js</span><svg aria-hidden="true" class="icon next" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
+        <a href="https://github.com/DaveWibs/for-desktop_RustVariant">Stoat for Desktop<span class="meta">Fork · Desktop</span><svg aria-hidden="true" class="icon out" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+      </details>
+    </section>
 
-        <!-- Expertise Section -->
-        <section id="expertise" class="services">
-            <div class="container">
-                <div class="section-header">
-                    <h2>Core Expertise</h2>
-                    <div class="separator"></div>
-                </div>
-                <div class="services-grid">
-                    <div class="service-card">
-                        <div class="service-icon">
-                            <i class="fab fa-rust"></i>
-                        </div>
-                        <h3>Systems Programming</h3>
-                        <p>Building high-performance, memory-safe applications and tools using Rust for desktop and systems-level tasks.</p>
-                    </div>
-                    <div class="service-card">
-                        <div class="service-icon">
-                            <i class="fab fa-python"></i>
-                        </div>
-                        <h3>Backend & AI</h3>
-                        <p>Developing robust backend services and AI-integrated workflows with Python, focusing on automation and data processing.</p>
-                    </div>
-                    <div class="service-card">
-                        <div class="service-icon">
-                            <i class="fab fa-js"></i>
-                        </div>
-                        <h3>Full-Stack TypeScript</h3>
-                        <p>Creating modern, type-safe web applications and scalable APIs using TypeScript and the Node.js ecosystem.</p>
-                    </div>
-                    <div class="service-card">
-                        <div class="service-icon">
-                            <i class="fas fa-microchip"></i>
-                        </div>
-                        <h3>AI Engineering</h3>
-                        <p>Integrating Large Language Models (LLMs) and local AI (Ollama) into applications to automate complex cognitive tasks.</p>
-                    </div>
-                    <div class="service-card">
-                        <div class="service-icon">
-                            <i class="fas fa-cloud"></i>
-                        </div>
-                        <h3>Cloud Infrastructure</h3>
-                        <p>Architecting and deploying scalable solutions on AWS, leveraging serverless and containerized environments.</p>
-                    </div>
-                    <div class="service-card">
-                        <div class="service-icon">
-                            <i class="fas fa-terminal"></i>
-                        </div>
-                        <h3>Tooling & Automation</h3>
-                        <p>Building custom CLI tools and internal developer platforms to streamline engineering workflows and productivity.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Projects Section -->
-        <section id="projects" class="projects">
-            <div class="container">
-                <div class="section-header">
-                    <h2>Projects</h2>
-                    <div class="separator"></div>
-                </div>
-                <div class="projects-filter">
-                    <button class="filter-btn active" data-filter="all">All</button>
-                    <button class="filter-btn" data-filter="integration">Integration</button>
-                    <button class="filter-btn" data-filter="ai">AI</button>
-                    <button class="filter-btn" data-filter="development">Development</button>
-                </div>
-                <div class="projects-grid">
-                    <div class="project-card" data-category="development">
-                        <div class="project-img">
-                            <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?q=80&w=800&auto=format&fit=crop" alt="ArchiveFinder Project Image">
-                        </div>
-                        <div class="project-info">
-                            <h3>ArchiveFinder</h3>
-                            <p>A lightweight, privacy-first TS & Rust frontend for searching archive.org.</p>
-                            <div class="project-tags">
-                                <span>Rust</span>
-                                <span>TypeScript</span>
-                                <span>Web</span>
-                            </div>
-                            <a href="https://github.com/DaveWibs/ArchiveFinder" class="project-link">View GitHub <i class="fab fa-github"></i></a>
-                        </div>
-                    </div>
-                    <div class="project-card" data-category="development">
-                        <div class="project-img">
-                            <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=800&auto=format&fit=crop" alt="Stoat for Desktop Project Image">
-                        </div>
-                        <div class="project-info">
-                            <h3>Stoat for Desktop</h3>
-                            <p>Stoat for Desktop – a cross-platform application for Windows, macOS, and Linux built with Rust.</p>
-                            <div class="project-tags">
-                                <span>Rust</span>
-                                <span>Desktop</span>
-                                <span>Cross-platform</span>
-                            </div>
-                            <a href="https://github.com/DaveWibs/for-desktop_rustvariant" class="project-link">View GitHub <i class="fab fa-github"></i></a>
-                        </div>
-                    </div>
-                    <div class="project-card" data-category="integration ai">
-                        <div class="project-img">
-                            <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?q=80&w=800&auto=format&fit=crop" alt="Apollo AI Support Co-pilot">
-                        </div>
-                        <div class="project-info">
-                            <h3>AI-Powered Support Co-pilot - Apollo</h3>
-                            <p>A portable, intelligent technical support system leveraging natural language processing to automatically handle technical inquiries.</p>
-                            <div class="project-tags">
-                                <span>Python</span>
-                                <span>OpenAI API</span>
-                                <span>Gradio</span>
-                            </div>
-                            <a href="projects/apollo/index.html" class="project-link">View Details <i class="fas fa-arrow-right"></i></a>
-                        </div>
-                    </div>
-                    <div class="project-card" data-category="integration development">
-                        <div class="project-img">
-                            <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=800&auto=format&fit=crop" alt="AWS Reporter Project Image">
-                        </div>
-                        <div class="project-info">
-                            <h3>AWS Reporter</h3>
-                            <p>Run complex Cloudwatch queries with ease by leveraging the AWS CLI in a browser.</p>
-                            <div class="project-tags">
-                                <span>Node.js</span>
-                                <span>REST APIs</span>
-                                <span>AWS</span>
-                            </div>
-                            <a href="projects/aws-reporter/index.html" class="project-link">View Details <i class="fas fa-arrow-right"></i></a>
-                        </div>
-                    </div>
-                    <div class="project-card" data-category="ai development">
-                        <div class="project-img">
-                            <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?q=80&w=800&auto=format&fit=crop" alt="Cover Letter Generator Project Image">
-                        </div>
-                        <div class="project-info">
-                            <h3>Automated Cover Letter Generator</h3>
-                            <p>A system that uses local AI to produce custom cover letters for job applications.</p>
-                            <div class="project-tags">
-                                <span>Python</span>
-                                <span>Node.js</span>
-                                <span>AWS</span>
-                            </div>
-                            <a href="projects/cover-letter/index.html" class="project-link">View Details <i class="fas fa-arrow-right"></i></a>
-                        </div>
-                    </div>
-                    <div class="project-card" data-category="ai development">
-                        <div class="project-img">
-                            <img src="https://images.unsplash.com/photo-1516259762381-22954d7d3ad2?q=80&w=800&auto=format&fit=crop" alt="Documentation Creation Project Image">
-                        </div>
-                        <div class="project-info">
-                            <h3>AI-Powered Local Documentation creation</h3>
-                            <p>A local ollama powered documentation generator. Seamlessly reads code, understands its purpose and then produces documentation.</p>
-                            <div class="project-tags">
-                                <span>Python</span>
-                                <span>Ollama</span>
-                            </div>
-                            <a href="projects/documentation/index.html" class="project-link">View Details <i class="fas fa-arrow-right"></i></a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Contact Section -->
-        <section id="contact" class="contact">
-            <div class="container">
-                <div class="section-header">
-                    <h2>Contact Me</h2>
-                    <div class="separator"></div>
-                </div>
-                <div class="contact-content">
-                    <div class="contact-info">
-                        <div class="contact-item">
-                            <div class="contact-icon">
-                                <i class="fas fa-envelope"></i>
-                            </div>
-                            <div class="contact-text">
-                                <h3>Email</h3>
-                                <p>hello@dave.computer</p>
-                            </div>
-                        </div>
-                        <div class="contact-item">
-                            <div class="contact-icon">
-                                <i class="fas fa-map-marker-alt"></i>
-                            </div>
-                            <div class="contact-text">
-                                <h3>Location</h3>
-                                <p>Sydney, NSW</p>
-                            </div>
-                        </div>
-                        <div class="social-links">
-                            <a href="https://www.linkedin.com/in/david-botton-00a72ab3/" class="social-link"><i class="fab fa-linkedin"></i></a>
-                            <a href="https://github.com/DaveWibs" class="social-link"><i class="fab fa-github"></i></a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer>
-        <div class="container">
-            <div class="footer-content">
-                <p>&copy; 2026 Dave Botton. All Rights Reserved.</p>
-                <a href="#" class="back-to-top">
-                    <i class="fas fa-arrow-up"></i>
-                </a>
-            </div>
-        </div>
-    </footer>
-
-    <div id="cat-easter-egg" class="cat-container">
-        <div class="cat-content">
-            <span class="manga-text">Heh heh heh...</span>
-            <img src="images/cat.png" alt="Easter Egg Cat" class="cat-img">
-        </div>
-    </div>
-
-    <script src="js/main.js"></script>
+    <section class="wrap bio" id="about">
+      <div>
+        <h2><svg aria-hidden="true" class="icon prompt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" fill="currentColor" d="M1 3h4v3h3v3h3v6H8v3H5v3H1v-4h3v-3h3v-4H4V7H1zm11 14h11v4H12z"/></svg> About me</h2>
+        <p>I’m Dave, a software engineer based in Sydney. At LEAP Legal Software, I built tools that let people change how they read and navigate the app. I also built the SDK so other developers could bring those choices into their own integrations.</p>
+        <p id="expertise">Most of my work is in Rust, Python and TypeScript. Away from legal software, I like building things I’d use myself, from a desktop search tool for the Internet Archive to live captions for a Discord game night.</p>
+      </div>
+      <img src="images/1594969456203.jpg" alt="Dave Botton" width="200" height="200" loading="lazy">
+    </section>
+    <section class="wrap contact" id="contact">
+      <h2><svg aria-hidden="true" class="icon prompt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" fill="currentColor" d="M1 3h4v3h3v3h3v6H8v3H5v3H1v-4h3v-3h3v-4H4V7H1zm11 14h11v4H12z"/></svg> Get in touch</h2>
+      <div>
+        <a href="https://www.linkedin.com/in/david-botton-00a72ab3/"><svg aria-hidden="true" class="icon linkedin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M3 1.5h18q1.5 0 1.5 1.5v18q0 1.5-1.5 1.5H3q-1.5 0-1.5-1.5V3q0-1.5 1.5-1.5zm1.7 8v10H8v-10zm1.65-5.1a1.9 1.9 0 1 0 0 3.8 1.9 1.9 0 1 0 0-3.8zm3.8 5.1v10h3.2v-5c0-1.4.3-2.5 1.9-2.5s1.65 1.4 1.65 2.6v4.9H20v-5.6c0-2.8-.65-4.6-3.75-4.6-1.5 0-2.5.8-3 1.6V9.5z"/></svg> LinkedIn <svg aria-hidden="true" class="icon out" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+        <a href="https://github.com/DaveWibs"><svg aria-hidden="true" class="icon github" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.11.8-.25.8-.56v-2.16c-3.24.71-3.92-1.38-3.92-1.38-.53-1.35-1.3-1.71-1.3-1.71-1.05-.73.09-.71.09-.71 1.16.08 1.78 1.2 1.78 1.2 1.04 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.58-.29-5.29-1.29-5.29-5.74 0-1.27.45-2.3 1.2-3.12-.12-.3-.52-1.48.12-3.08 0 0 .98-.32 3.2 1.18a11.13 11.13 0 0 1 5.83 0c2.22-1.5 3.2-1.18 3.2-1.18.64 1.6.24 2.78.12 3.08.75.82 1.2 1.85 1.2 3.12 0 4.46-2.72 5.44-5.3 5.73.41.36.78 1.07.78 2.16v3.2c0 .31.21.68.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg> GitHub <svg aria-hidden="true" class="icon out" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <small>© 2026 Dave Botton</small>
+    <a href="#top">Back to top <svg aria-hidden="true" class="icon up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></a>
+  </footer>
+  <aside hidden class="easter-egg" aria-hidden="true">Heh heh heh...<img src="images/cat.png" alt=""></aside>
 </body>
 </html>

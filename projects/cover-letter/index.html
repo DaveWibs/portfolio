@@ -1,189 +1,45 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en-AU" id="top">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Automated Cover Letter Generator | Dave Botton</title>
-    <link rel="stylesheet" href="../../css/style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Raleway:wght@300;400;500;700&display=swap" rel="stylesheet">
-    <style>
-        .project-detail {
-            padding: var(--spacing-xl) 0;
-        }
-        .project-detail-header {
-            margin-bottom: var(--spacing-lg);
-        }
-        .project-detail-header h1 {
-            margin-bottom: var(--spacing-xs);
-        }
-        .back-link {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.5rem;
-            margin-bottom: var(--spacing-md);
-            font-weight: 500;
-        }
-        .back-link i {
-            transition: transform var(--transition-fast);
-        }
-        .back-link:hover i {
-            transform: translateX(-4px);
-        }
-        .project-content {
-            display: grid;
-            grid-template-columns: 2fr 1fr;
-            gap: var(--spacing-lg);
-        }
-        .project-image {
-            width: 100%;
-            height: 400px;
-            background-color: var(--background-alt);
-            border-radius: 8px;
-            margin-bottom: var(--spacing-md);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: var(--text-color-lighter);
-            font-size: 1.8rem;
-        }
-        .project-sidebar {
-            background-color: var(--background-alt);
-            padding: var(--spacing-md);
-            border-radius: 8px;
-            position: sticky;
-            top: 100px;
-        }
-        .project-info-item {
-            margin-bottom: var(--spacing-md);
-        }
-        .project-info-item:last-child {
-            margin-bottom: 0;
-        }
-        .project-info-item h3 {
-            font-size: 1.8rem;
-            margin-bottom: 0.5rem;
-            color: var(--primary-color);
-        }
-        .tech-list {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 0.8rem;
-        }
-        .tech-item {
-            background-color: var(--background-color);
-            padding: 0.5rem 1.2rem;
-            border-radius: 20px;
-            font-size: 1.4rem;
-        }
-        @media (max-width: 992px) {
-            .project-content {
-                grid-template-columns: 1fr;
-            }
-            .project-sidebar {
-                position: static;
-            }
-        }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cover Letter Generator — Dave Botton</title>
+  <meta name="description" content="A writing tool that matches experience from a résumé to a job description using a local language model.">
+  <link rel="icon" href="../../images/mark.svg">
+  <link rel="preload" href="../../fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../css/style.css">
+  <script src="../../js/main.js"></script>
 </head>
-<body class="light-mode">
-    <header>
-        <div class="container">
-            <nav>
-                <div class="logo"><a href="../../index.html">DB</a></div>
-                <ul class="nav-links">
-                    <li><a href="../../index.html#about" class="nav-link">About</a></li>
-                    <li><a href="../../index.html#expertise" class="nav-link">Expertise</a></li>
-                    <li><a href="../../index.html#projects" class="nav-link">Projects</a></li>
-                    <li><a href="../../index.html#contact" class="nav-link">Contact</a></li>
-                </ul>
-                <div class="theme-toggle">
-                    <i class="fas fa-sun light-icon"></i>
-                    <i class="fas fa-moon dark-icon"></i>
-                    <div class="toggle-ball"></div>
-                </div>
-                <div class="menu-toggle">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </div>
-            </nav>
-        </div>
-    </header>
-
-    <main>
-        <section class="project-detail">
-            <div class="container">
-                <a href="../../index.html#projects" class="back-link"><i class="fas fa-arrow-left"></i> Back to Projects</a>
-                <div class="project-detail-header">
-                    <h1>Automated Cover Letter Generator</h1>
-                    <div class="separator"></div>
-                </div>
-                <div class="project-content">
-                    <div class="project-main">
-                        <div class="project-image">
-                            <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?q=80&w=1200&auto=format&fit=crop" alt="Cover Letter Generator" style="width: 100%; height: 100%; object-fit: cover; border-radius: 8px;">
-                        </div>
-                        <h2>Project Overview</h2>
-                        <p>The Automated Cover Letter Generator is a system that uses local AI to produce custom, tailored cover letters for job applications. By analyzing job descriptions and user resumes, it creates personalized, professional cover letters that highlight relevant skills and experiences.</p>
-                        
-                        <h2>Challenge</h2>
-                        <p>The modern job market often requires highly tailored applications for every submission, which can be an incredibly time-consuming process for candidates. Maintaining a high quality of personalization while applying to multiple roles often leads to "application fatigue" and a decrease in the overall impact of the cover letter.</p>
-                        
-                        <h2>Solution</h2>
-                        <p>I built an automated generator that leverages local Large Language Models (LLMs) to analyze both a specific job description and a user's master resume. By identifying the most relevant overlapping skills and experiences, the system generates a professional, highly-tailored cover letter draft. The entire process runs locally, ensuring that sensitive personal resume data never leaves the user's machine.</p>
-                        
-                        <h2>Results</h2>
-                        <p>The tool successfully reduced the time spent on individual cover letter drafts from roughly 30 minutes to under 2 minutes. This allowed for a much higher volume of high-quality applications without sacrificing the personal touch required to stand out to recruiters and ATS systems.</p>
-                    </div>
-                    <div class="project-sidebar">
-                        <div class="project-info-item">
-                            <h3>Technologies</h3>
-                            <div class="tech-list">
-                                <span class="tech-item">Python</span>
-                                <span class="tech-item">Node.js</span>
-                                <span class="tech-item">AWS</span>
-                            </div>
-                        </div>
-                        <div class="project-info-item">
-                            <h3>Timeline</h3>
-                            <p>2023 - Present</p>
-                        </div>
-                        <div class="project-info-item">
-                            <h3>Key Features</h3>
-                            <ul>
-                                <li>Job description analysis</li>
-                                <li>Resume parsing and skill matching</li>
-                                <li>Customizable templates</li>
-                                <li>Privacy-focused local AI processing</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer>
-        <div class="container">
-            <div class="footer-content">
-                <p>&copy; 2026 Dave Botton. All Rights Reserved.</p>
-                <a href="#" class="back-to-top">
-                    <i class="fas fa-arrow-up"></i>
-                </a>
-            </div>
-        </div>
-    </footer>
-
-    <div id="cat-easter-egg" class="cat-container">
-        <div class="cat-content">
-            <span class="manga-text">Heh heh heh...</span>
-            <img src="../../images/cat.png" alt="Easter Egg Cat" class="cat-img">
-        </div>
-    </div>
-
-    <script src="../../js/main.js"></script>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="wrap">
+    <a class="brand" href="../../index.html" aria-label="DaveWibs home"><img src="../../images/mark.svg" alt="" width="40" height="36">DaveWibs</a>
+    <nav aria-label="Main">
+      <a href="../../index.html#projects">Work</a>
+      <a href="../../index.html#about">About</a>
+      <a href="../../index.html#contact">Contact</a>
+      <button class="theme" type="button" aria-label="Dark mode" aria-pressed="false" hidden><svg aria-hidden="true" class="icon moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 13A9 9 0 0 1 11 3.2 9 9 0 1 0 20.8 13Z"/></svg><svg aria-hidden="true" class="icon sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></button>
+    </nav>
+  </header>
+  <main id="main">
+    <article class="wrap story">
+      <a class="back" href="../../index.html#projects"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12H4m7 7-7-7 7-7"/></svg> Selected work</a>
+      <div class="eyebrow">Python · Node.js</div>
+      <h1>Cover Letter Generator</h1>
+      <p class="lead">A writing tool that matches experience from a résumé to a job description using a local language model.</p>
+      <h2>The repetitive part</h2>
+      <p>Writing a letter for each application meant going back through the same résumé looking for examples that matched a different set of requirements.</p>
+      <h2>Keeping the résumé local</h2>
+      <p>I built a tool that compares a job description with a master résumé, selects relevant experience and uses a local model to draft a letter. The résumé stays on the user’s computer.</p>
+      <h2>Time to edit</h2>
+      <p>In my workflow, the first draft went from roughly half an hour to under two minutes. I could spend that time checking the examples and rewriting the letter in my own voice.</p>
+      <a class="back" href="../../index.html#projects"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12H4m7 7-7-7 7-7"/></svg> Back to selected work</a>
+    </article>
+  </main>
+  <footer class="wrap">
+    <small>© 2026 Dave Botton</small>
+    <a href="#top">Back to top <svg aria-hidden="true" class="icon up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></a>
+  </footer>
+  <aside hidden class="easter-egg" aria-hidden="true">Heh heh heh...<img src="../../images/cat.png" alt=""></aside>
 </body>
 </html>

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en-AU" id="top">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LEAP Accessibility — Dave Botton</title>
+  <meta name="description" content="I built the full accessibility suite for LEAP Web, along with an SDK that lets third-party developers bring the same accessibility preferences into their apps.">
+  <link rel="icon" href="../../images/mark.svg">
+  <link rel="preload" href="../../fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../css/style.css">
+  <script src="../../js/main.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="wrap">
+    <a class="brand" href="../../index.html" aria-label="DaveWibs home"><img src="../../images/mark.svg" alt="" width="40" height="36">DaveWibs</a>
+    <nav aria-label="Main">
+      <a href="../../index.html#projects">Work</a>
+      <a href="../../index.html#about">About</a>
+      <a href="../../index.html#contact">Contact</a>
+      <button class="theme" type="button" aria-label="Dark mode" aria-pressed="false" hidden><svg aria-hidden="true" class="icon moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 13A9 9 0 0 1 11 3.2 9 9 0 1 0 20.8 13Z"/></svg><svg aria-hidden="true" class="icon sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></button>
+    </nav>
+  </header>
+  <main id="main">
+    <article class="wrap story">
+      <a class="back" href="../../index.html#projects"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12H4m7 7-7-7 7-7"/></svg> Selected work</a>
+      <div class="eyebrow">LEAP Legal Software · Web</div>
+      <h1>LEAP Accessibility</h1>
+      <p class="lead">I built the full accessibility suite for LEAP Web, along with an SDK that lets third-party developers bring the same accessibility preferences into their apps.</p>
+<img class="case-cover" src="../../images/leap.png" width="180" height="103" alt="">
+      <h2>A workspace that adapts to the reader</h2>
+      <p>A lawyer reviewing a long document might want larger type and a guide to keep their place. Someone tabbing through a matter needs to see exactly which field has focus. I brought those controls together in one widget that stays with people as they move through LEAP Web.</p>
+      <h2>Reading and navigation</h2>
+      <ul>
+          <li><strong>Text size.</strong> A slider scales text across LEAP, with a reset to the default size.</li>
+          <li><strong>Font choice.</strong> Readers can switch between the default font, Verdana, Atkinson Hyperlegible and OpenDyslexic.</li>
+          <li><strong>Reading guide.</strong> A movable yellow guide helps readers follow one line or section at a time.</li>
+          <li><strong>Keyboard focus.</strong> A yellow outline follows the Tab key from one field, button or link to the next.</li>
+          <li><strong>Reduced motion.</strong> People can minimise animations such as menus and dialogs sliding into view.</li>
+        </ul>
+      <h2>Keeping the controls within reach</h2>
+      <p>People can move the widget to either side of the window, dock it or toggle it with a keyboard shortcut. I kept shared preferences in sync with Application Settings so that a change in one place shows up in the other.</p>
+      <h2>An SDK for third-party developers</h2>
+      <p>LEAP users also work in apps built by other teams. I built the accessibility SDK so those developers could use LEAP’s accessibility settings in their own interfaces. That way, a person’s reading preferences can follow them into an integration.</p>
+      <h2>Further reading</h2>
+      <p>The <a href="https://community.leap.com.au/s/article/LEAP-Accessibility-AU">LEAP Help Centre</a> documents the widget and each control. The suite is part of <a href="https://www.leaplegalsoftware.com/au/accessibility/">LEAP’s ongoing work towards WCAG 2.2 Level AA</a>.</p>
+      <a class="back" href="../../index.html#projects"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12H4m7 7-7-7 7-7"/></svg> Back to selected work</a>
+    </article>
+  </main>
+  <footer class="wrap">
+    <small>© 2026 Dave Botton</small>
+    <a href="#top">Back to top <svg aria-hidden="true" class="icon up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></a>
+  </footer>
+  <aside hidden class="easter-egg" aria-hidden="true">Heh heh heh...<img src="../../images/cat.png" alt=""></aside>
+</body>
+</html>
