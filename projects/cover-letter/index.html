@@ -6,7 +6,7 @@
     <title>Cover Letter Generator — Dave Botton</title>
     <meta
       name="description"
-      content="A writing tool that matches experience from a résumé to a job description using a local language model."
+      content="I built a command-line tool that drafts a cover letter from a résumé, a company name and a job title."
     />
     <link rel="icon" href="../../assets/cat.svg" />
     <link rel="stylesheet" href="../../css/style.css" />
@@ -60,12 +60,25 @@
         </svg>
         Projects</a
       >
-      <div class="eyebrow">Python · Node.js</div>
+      <div class="eyebrow">Python · Ollama</div>
       <h1>Cover Letter Generator</h1>
       <p class="lead">
-        A writing tool that matches experience from a résumé to a job description using a local language
-        model.
+        I built a command-line tool that drafts a cover letter from a résumé, a company name and a job
+        title.
       </p>
+      <figure class="screenshot">
+        <a href="../../assets/screenshots/letter.webp">
+          <img
+            src="../../assets/screenshots/letter.webp"
+            alt="Help output showing the required résumé, company and position arguments and options for saving PDF and Word files."
+            width="1352"
+            height="708"
+            loading="lazy"
+          />
+          <span class="shot-bar"><span>Command line</span><span>Enlarge</span></span>
+        </a>
+        <figcaption>One command can save an editable Word document and a PDF.</figcaption>
+      </figure>
       <h2>The repetitive part</h2>
       <p>
         Writing a letter for each application meant going back through the same résumé looking for
@@ -73,8 +86,9 @@
       </p>
       <h2>Keeping the résumé local</h2>
       <p>
-        I built a tool that compares a job description with a master résumé, selects relevant experience
-        and uses a local model to draft a letter. The résumé stays on the user’s computer.
+        The tool reads a PDF or Word document and looks up information about the company online. A local
+        model running through Ollama uses that context to draft the letter, keeping the résumé on the
+        computer.
       </p>
       <h2>Time to edit</h2>
       <p>
@@ -97,8 +111,5 @@
         Back to projects</a
       >
     </main>
-    <div class="surprise" hidden aria-hidden="true">
-      <img src="../../assets/cat.png" alt="" width="225" />
-    </div>
   </body>
 </html>

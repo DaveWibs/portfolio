@@ -476,41 +476,6 @@ input {
 .story li {
   margin-top: 0.8em;
 }
-.caption-example {
-  margin: 1.5rem 0;
-}
-.caption-frame {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  justify-content: flex-end;
-  gap: 0.4rem;
-  min-height: clamp(13rem, 30vw, 18rem);
-  padding: clamp(0.65rem, 2vw, 1.4rem);
-  background: #15182f url(../assets/night.png) 90% bottom / cover no-repeat;
-  image-rendering: pixelated;
-  border: 2px solid var(--edge);
-  border-radius: 5px;
-}
-.caption-frame span {
-  background: #171827;
-  color: #fffced;
-  padding: 0.23em 0.6em;
-  font-weight: 650;
-}
-.caption-frame strong {
-  font: 0.9em dm-mono, monospace;
-  text-transform: uppercase;
-  margin-right: 0.5em;
-  color: #ffdc61;
-}
-.caption-frame span + span strong {
-  color: #9ce7ed;
-}
-.caption-example figcaption {
-  margin-top: 0.5rem;
-  font-size: 0.92rem;
-}
 @media (min-width: 1051px) {
   .enhanced #about {
     position: absolute;
@@ -705,13 +670,6 @@ input {
 .filelist span {
   min-width: 0;
 }
-.surprise {
-  position: fixed;
-  z-index: 300;
-  right: 0;
-  bottom: -55px;
-  pointer-events: none;
-}
 @media (min-width: 1051px) {
   #projects {
     grid-column: 2;
@@ -771,4 +729,254 @@ input {
 }
 @media (max-width:360px) {
   .profile h1 { font-size:1.8rem }
+}
+
+/* Screenshots open as ordinary image links without JavaScript. */
+.source {
+  margin-top: 0.6rem;
+}
+.screenshot {
+  margin: 1.7rem 0;
+}
+.screenshot > a {
+  display: block;
+  overflow: hidden;
+  border: 2px solid var(--line);
+  border-radius: 5px;
+  box-shadow: 3px 3px var(--edge);
+  text-decoration: none;
+  cursor: zoom-in;
+}
+.screenshot img,
+.viewer img {
+  display: block;
+  width: 100%;
+  height: auto;
+  image-rendering: auto;
+}
+.shot-bar,
+.viewer-tools,
+.scoreboard,
+.game-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  padding: 0.6rem 0.85rem;
+}
+.shot-bar,
+.viewer-tools {
+  border-top: 2px solid var(--line);
+  font-size: 0.94rem;
+  font-weight: 700;
+}
+.shot-bar span:last-child {
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+.shot-bar span:last-child::after {
+  content: '';
+  display: inline-block;
+  margin-left: 0.4em;
+  width: 0.8em;
+  height: 0.8em;
+  background: currentColor;
+  clip-path: polygon(20% 0, 100% 0, 100% 80%, 84% 80%, 84% 28%, 12% 100%, 0 88%, 72% 16%, 20% 16%);
+}
+.screenshot > a:is(:focus-visible, :hover) .shot-bar {
+  background: var(--hover);
+  color: white;
+}
+.screenshot figcaption {
+  font-size: 0.93rem;
+  margin-top: 0.8rem;
+}
+.tools-and-widget figure {
+  max-width: 270px;
+  margin-inline: auto;
+}
+.tools-and-widget ul {
+  padding-left: 1.25rem;
+  margin: 0;
+}
+@media (min-width: 745px) {
+  .tools-and-widget {
+    display: grid;
+    grid-template-columns: 1fr 38%;
+    gap: 2rem;
+    align-items: center;
+  }
+  .tools-and-widget figure {
+    grid-area: 1 / 2;
+    margin: 0;
+  }
+}
+html:has(dialog[open]) {
+  overflow: hidden;
+}
+.viewer::backdrop,
+.surprise::backdrop {
+  background: #0c102bbf;
+}
+dialog.viewer {
+  width: fit-content;
+  max-width: 96vw;
+  max-height: 96dvh;
+}
+.viewport {
+  overflow: auto;
+  max-height: 72dvh;
+  background: #171827;
+  outline-offset: -4px;
+}
+.viewport img {
+  width: auto;
+  margin: auto;
+  max-width: 95vw;
+  max-height: 72dvh;
+  cursor: zoom-in;
+}
+.viewport.full img {
+  cursor: zoom-out;
+  max-width: none;
+  max-height: none;
+}
+.viewer-tools {
+  justify-content: center;
+  flex-wrap: wrap;
+  text-align: center;
+}
+.viewer-tools button {
+  padding: 0.25rem 0.6rem;
+  min-width: 2.5rem;
+  min-height: 2.4rem;
+  border: 2px solid var(--line);
+  border-radius: 4px;
+}
+.viewer-tools button:hover {
+  background: var(--hover);
+  color: white;
+}
+@media (max-width: 540px) {
+  .viewer-tools span {
+    order: -1;
+    flex-basis: 100%;
+  }
+  .viewport, .viewport img {
+    max-height: 60dvh;
+  }
+}
+
+/* Cat Cache */
+.brand {
+  touch-action: manipulation;
+}
+.surprise .titlebar,
+.viewer .titlebar {
+  position: sticky;
+  top: 0;
+  background: var(--paper);
+  z-index: 1;
+}
+.scoreboard {
+  font: 400 0.88rem dm-mono, monospace;
+}
+.deck,
+.reward {
+  border-block: 2px solid var(--line);
+  background: #191931 url(../assets/night.png) right bottom / cover;
+}
+.deck {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: clamp(0.5rem, 2vw, 0.8rem);
+  padding: clamp(0.8rem, 3vw, 1.35rem);
+}
+.deck button {
+  display: grid;
+  place-items: center;
+  position: relative;
+  aspect-ratio: 1;
+  border: 2px solid #12142b;
+  border-radius: 6px;
+  box-shadow: inset 0 0 0 3px #aac6ff, 0 3px #12142b;
+  background: repeating-linear-gradient(135deg, #3846aa 0 5px, #404eb9 5px 10px);
+}
+.deck button:focus-visible {
+  outline: 3px solid #ffdc61;
+  outline-offset: 1px;
+}
+.deck button:where(:not(.matched,.revealed))::before {
+  content: '?' / '';
+  color: #fffced;
+  font: 700 clamp(2rem, 10vw, 3.5rem)/1 pixelify-sans, monospace;
+  text-shadow: 3px 3px #151c65;
+}
+.deck button:not(.matched):hover {
+  border-color: #ffdc61;
+}
+.deck button.revealed,
+.deck button.matched {
+  background: #fffced;
+  box-shadow: 0 3px #12142b;
+}
+.deck button.matched {
+  background: #9fe8cb;
+  cursor: default;
+}
+.deck .matched::after {
+  content: '✓' / '';
+  position: absolute;
+  top: -3px;
+  right: -3px;
+  width: 1.35em;
+  background: #172842;
+  color: white;
+  border-radius: 50%;
+  font-size: 0.85rem;
+}
+.deck img {
+  position: absolute;
+  width: 68%;
+}
+.game-controls {
+  padding: 1rem;
+  min-height: 5rem;
+}
+@media (max-width: 480px) {
+  .game-controls {
+    min-height: 6.5rem;
+  }
+}
+.game-controls .key {
+  flex: none;
+  padding: 0.55rem 0.75rem;
+}
+.reward {
+  overflow: hidden;
+  position: relative;
+  height: clamp(13rem, 60vw, 21rem);
+  padding: 1rem;
+  text-align: center;
+}
+.reward h2 {
+  color: #ffdc61;
+  font-size: clamp(2rem, 8vw, 3rem);
+  text-shadow: 3px 3px #171827;
+}
+.reward img {
+  position: absolute;
+  width: min(55%, 240px);
+  right: 4%;
+  bottom: -18%;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .reward img { animation: peek 0.55s ease-out; }
+  .revealed img { animation: reveal 0.15s ease-out; }
+  @keyframes peek {
+    from { transform: translateY(105%); }
+  }
+  @keyframes reveal {
+    from { transform: scaleX(0); }
+  }
 }

@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en-AU" id="top">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bridge Captions — Dave Botton</title>
+    <meta
+      name="description"
+      content="I built a second-screen caption display for Discord. You can keep the game in full screen and glance across to see who said what."
+    />
+    <link rel="icon" href="../../assets/cat.svg" />
+    <link rel="stylesheet" href="../../css/style.css" />
+    <script src="../../js/main.js"></script>
+  </head>
+  <body class="detail">
+    <a href="#main" class="skip">Skip to content</a>
+    <header>
+      <a class="brand" href="../../index.html"
+        ><img src="../../assets/cat.svg" width="31" height="28" alt="" />DaveOS</a
+      >
+      <nav aria-label="Main">
+        <a href="../../index.html#about">About</a><a href="../../index.html#projects">Projects</a>
+      </nav>
+      <div class="time">Sydney &nbsp; <span class="localtime">Australia</span></div>
+      <button class="appearance" type="button" aria-label="Dark mode" aria-pressed="false" hidden>
+        <svg
+          aria-hidden="true"
+          viewBox="0 0 20 20"
+          width="22"
+          height="22"
+          fill="currentColor"
+          shape-rendering="crispEdges"
+        >
+          <path
+            class="moon"
+            d="M9 1h3v2h-2v2H8v6h2v2h2v1h5v-1h2v2h-2v2h-3v2H7v-2H4v-2H2v-3H1V7h2V5h2V3h4z"
+          />
+          <path class="moon" fill="#b54823" d="M15 2h2v2h2v2h-2v2h-2V6h-2V4h2z" />
+          <path
+            class="sun"
+            fill="#ffda62"
+            d="M9 0h2v3H9zM9 17h2v3H9zM0 9h3v2H0zM17 9h3v2h-3zM2 2h2v1h1v2H3V4H2zM16 2h2v2h-1v1h-2V3h1zM2 16h1v-1h2v2H4v1H2zM15 15h2v1h1v2h-2v-1h-1zM7 5h6v2h2v6h-2v2H7v-2H5V7h2z"
+          />
+        </svg>
+      </button>
+    </header>
+    <main class="wrap story" id="main">
+      <a class="back" href="../../index.html#projects"
+        ><svg
+          aria-hidden="true"
+          class="icon"
+          fill="none"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+        >
+          <path d="M21 12H4m7 7-7-7 7-7"></path>
+        </svg>
+        Projects</a
+      >
+      <div class="eyebrow">Node.js · Python · Whisper</div>
+      <h1>Bridge Captions</h1>
+      <p class="lead">
+        I built a second-screen caption display for Discord. You can keep the game in full screen and
+        glance across to see who said what.
+      </p>
+      <p class="source">
+        <a href="https://github.com/DaveWibs/bridge-captions">View Bridge Captions on GitHub</a>
+      </p>
+      <figure class="screenshot">
+        <a href="../../assets/screenshots/conversation.webp">
+          <img
+            src="../../assets/screenshots/conversation.webp"
+            alt="Maya suggests the left path, Sam asks for a second and Alex spots a chest. Each line starts with the speaker’s name."
+            width="1320"
+            height="1034"
+            loading="lazy"
+          />
+          <span class="shot-bar"><span>Live captions</span><span>Enlarge</span></span>
+        </a>
+        <figcaption>
+          The built-in demo lets you try the reading controls without joining a voice channel.
+        </figcaption>
+      </figure>
+      <h2>Keeping your place</h2>
+      <p>
+        When new messages keep pushing a line out of view, it’s easy to miss the rest of a conversation.
+        I added a switch to stop the page scrolling while captions keep coming in. One click takes you
+        back to the latest line.
+      </p>
+      <figure class="screenshot">
+        <a href="../../assets/screenshots/contrast.webp">
+          <img
+            src="../../assets/screenshots/contrast.webp"
+            alt="Large white captions on a black background, with small speaker labels above each line."
+            width="1320"
+            height="1034"
+            loading="lazy"
+          />
+          <span class="shot-bar"><span>High contrast</span><span>Enlarge</span></span>
+        </a>
+        <figcaption>
+          Full screen hides the settings so the conversation has the whole monitor.
+        </figcaption>
+      </figure>
+      <h2>Where the audio goes</h2>
+      <p>
+        A Discord bot joins the voice channel. By default, Whisper transcribes speech on the player’s PC.
+        The app doesn’t save the audio or captions. There’s also an optional paid mode that sends audio
+        to OpenAI, with a consent step before it’s enabled.
+      </p>
+      <h2>What I’ve tested</h2>
+      <p>
+        This is a prototype. I’ve tested the display and local transcription. The online tests use a
+        simulated service, and I still want to try a live call with players on both PC and PS5.
+      </p>
+      <a class="back" href="../../index.html#projects"
+        ><svg
+          aria-hidden="true"
+          class="icon"
+          fill="none"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+        >
+          <path d="M21 12H4m7 7-7-7 7-7"></path>
+        </svg>
+        Back to projects</a
+      >
+    </main>
+  </body>
+</html>
