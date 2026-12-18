@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en-AU" id="top">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>StickVideo Studio - Dave Botton</title>
+    <meta
+      name="description"
+      content="StickVideo Studio is a local Windows animation studio with editable storyboards, expressive narration, original music and landscape or vertical video exports."
+    />
+    <link rel="icon" href="../../assets/cat.svg" />
+    <link rel="stylesheet" href="../../css/style.css" />
+    <script src="../../js/main.js"></script>
+  </head>
+  <body class="detail">
+    <a href="#main" class="skip">Skip to content</a>
+    <header>
+      <a class="brand" href="../../index.html"
+        ><img src="../../assets/cat.svg" width="31" height="28" alt="" />DaveOS</a
+      >
+      <nav aria-label="Main">
+        <a href="../../index.html#about">About</a><a href="../../index.html#projects">Projects</a>
+      </nav>
+      <div class="time">Sydney &nbsp; <span class="localtime">Australia</span></div>
+      <button class="appearance" type="button" aria-label="Dark mode" aria-pressed="false" hidden>
+        <svg
+          aria-hidden="true"
+          viewBox="0 0 20 20"
+          width="22"
+          height="22"
+          fill="currentColor"
+          shape-rendering="crispEdges"
+        >
+          <path
+            class="moon"
+            d="M9 1h3v2h-2v2H8v6h2v2h2v1h5v-1h2v2h-2v2h-3v2H7v-2H4v-2H2v-3H1V7h2V5h2V3h4z"
+          />
+          <path class="moon" fill="#b54823" d="M15 2h2v2h2v2h-2v2h-2V6h-2V4h2z" />
+          <path
+            class="sun"
+            fill="#ffda62"
+            d="M9 0h2v3H9zM9 17h2v3H9zM0 9h3v2H0zM17 9h3v2h-3zM2 2h2v1h1v2H3V4H2zM16 2h2v2h-1v1h-2V3h1zM2 16h1v-1h2v2H4v1H2zM15 15h2v1h1v2h-2v-1h-1zM7 5h6v2h2v6h-2v2H7v-2H5V7h2z"
+          />
+        </svg>
+      </button>
+    </header>
+    <main class="wrap story" id="main">
+      <a class="back" href="../../index.html#projects"
+        ><svg
+          aria-hidden="true"
+          class="icon"
+          fill="none"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+        >
+          <path d="M21 12H4m7 7-7-7 7-7"></path>
+        </svg>
+        Projects</a
+      >
+      <div class="eyebrow">Windows � Rust � TypeScript � FFmpeg</div>
+      <h1>StickVideo Studio</h1>
+      <p class="lead">
+        A script is only the start of an explainer. It still needs a voice, a presenter, illustrations,
+        music and an edit. I built StickVideo Studio to bring those jobs into one browser editor,
+        with the production running locally on a Windows PC.
+      </p>
+      <figure class="screenshot">
+        <a href="../../assets/screenshots/stickvideo-editor.jpg">
+          <img src="../../assets/screenshots/stickvideo-editor.jpg"
+            alt="StickVideo's editor showing a satellite explainer, an animated presenter, narrator controls and a seven-scene storyboard."
+            width="1280" height="720" loading="lazy" />
+          <span class="shot-bar"><span>Script to storyboard</span><span>Enlarge</span></span>
+        </a>
+        <figcaption>The working editor with the original satellite explainer demo.</figcaption>
+      </figure>
+      <h2>Direct one scene at a time</h2>
+      <p>
+        Each paragraph becomes an editable scene. The creator can change its narration, expression,
+        gesture and camera framing, then preview it before rendering the episode. The importer accepts
+        Word documents, plain text, Markdown and subtitle files, with a preview of the scene breaks.
+      </p>
+      <p>
+        Scene lengths follow the generated speech. Matching voice takes and rendered clips are cached,
+        so changing one line can reuse the work around it. A Rust backend manages the production queue,
+        while TypeScript powers the editor and shared drawing code keeps its preview and export aligned.
+      </p>
+      <h2>A consistent cast and look</h2>
+      <p>
+        The presenter uses a reusable 2D rig across 14 animated sets. Reference images suggest an
+        editable palette and linework for the episode. The same character, colours and brush settings
+        carry through scene changes, and channel libraries keep drafts, voice takes, artwork and music
+        organised separately.
+      </p>
+      <figure class="screenshot">
+        <a href="../../assets/screenshots/stickvideo-style.jpg">
+          <img src="../../assets/screenshots/stickvideo-style.jpg"
+            alt="The Style tab applies a reference-derived colour palette and linework to an episode in StickVideo Studio."
+            width="1280" height="720" loading="lazy" />
+          <span class="shot-bar"><span>Episode art direction</span><span>Enlarge</span></span>
+        </a>
+        <figcaption>Reference images guide colour and linework; they do not train an image model.</figcaption>
+      </figure>
+      <h2>Voices and music on the machine</h2>
+      <p>
+        I compared six level-matched narration samples across four local engines. The demo uses Theo,
+        an original British male voice designed with VoxCPM2. ACE Music Flash generates original scores,
+        and the audio mix lowers the music under speech. The production pipeline uses native model
+        runtimes, Node.js and FFmpeg with NVIDIA encoding.
+      </p>
+      <h2>Check the actual export</h2>
+      <p>
+        Studio exports landscape explainers and vertical Shorts with captions. Each completed job keeps
+        its script, audio, scene timing and project data alongside the MP4. Optional TrueNAS archiving
+        checks file hashes after copying.
+      </p>
+      <p>
+        The 60-second landscape demo and 32-second Short passed full decoding, audio and timing checks.
+        A separate 30-minute, 120-scene export also decoded in full. That longer check used voice only
+        and economy rendering, drawn at 540p and upscaled to 1080p at 12 frames per second.
+      </p>
+      <p>
+        Mouth shapes currently follow speech energy and caption timing is approximate. Those limits
+        remain visible in the project rather than being hidden behind a polished preview.
+      </p>
+      <a class="back" href="../../index.html#projects"
+        ><svg
+          aria-hidden="true"
+          class="icon"
+          fill="none"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+        >
+          <path d="M21 12H4m7 7-7-7 7-7"></path>
+        </svg>
+        Back to projects</a
+      >
+    </main>
+  </body>
+</html>
+
